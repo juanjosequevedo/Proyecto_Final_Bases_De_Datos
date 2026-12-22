@@ -36,4 +36,4 @@ $env:PG_BIN = "C:\Program Files\PostgreSQL\16\bin"
 
 El programa usa `initdb` y `pg_ctl` para crear y cerrar dos instancias temporales de PostgreSQL. Las pruebas usan el cliente de Flask y datos de ejemplo propios. No se conectan a la base de trabajo. Ejecútalas como usuario normal.
 
-Se prueban la carga automática y la manual, el acceso por perfil, los pacientes, los catálogos, la reserva simultánea, la atención, los cobros y los seis informes. Para ingresos se comprueban dos abonos en el mismo mes, un mes sin recaudo y dos pagos en meses diferentes.
+Se prueban el acceso por perfil, los pacientes, los catálogos, la reserva simultánea, la atención, los cobros y los seis informes. Para ingresos se comprueban dos abonos en el mismo mes, un mes sin recaudo y dos pagos en meses diferentes.
